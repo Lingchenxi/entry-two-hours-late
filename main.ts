@@ -9,6 +9,16 @@
 // It won is the shortest possible confession, and the funniest.
 // The apology comes first, so the excuse lands as charm, not lies.
 // Two hours is a lot; the line owns it instead of minimizing it.
+// Two hours late needs an excuse with confidence, not detail,
+// because a long explanation only gives people more to doubt.
+// A meeting about boundaries sounds calm, modern, and oddly final,
+// as if both sides arrived with notes and left with a decision.
+// The alarm winning is the honest core hiding inside the joke:
+// it rang, it waited, and eventually it stopped believing.
+// Self-deprecation keeps the apology warm instead of slippery,
+// so the listener can laugh before deciding whether to forgive.
+// Short lines travel better than elaborate alibis ever do.
+// This one admits defeat in the politest possible language.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
