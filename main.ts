@@ -13,7 +13,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "Sorry — my cat sat on my keys, looked at the clock, and chose violence; two hours later she moved for a treat she then refused.";
+  "Sorry — a goose guarded my car door for forty minutes, and I spent the other eighty explaining it to people who think I'm lying.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -30,3 +30,9 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Moving for a treat she then refused is the final insult.
 // The excuse is specific, visual and impossible to argue with.
 // This was the strongest scene-plus-reversal of the sixteen.
+
+// Optimization pass 2026-12-19 05:21 PST, sixteen candidates written.
+// Goose at the car door is specific and visual.
+// Forty plus eighty makes the two hours add up.
+// Explaining to skeptics is the second punishment.
+// Second look 05:21: strongest scene-plus-reversal kept, wording final.
