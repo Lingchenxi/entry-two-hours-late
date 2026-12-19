@@ -13,7 +13,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "Sorry — I got on the express train, fell asleep, and woke up two towns past my stop holding someone else's umbrella.";
+  "Sorry — my cat sat on my keys, looked at the clock, and chose violence; two hours later she moved for a treat she then refused.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -21,3 +21,12 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Two towns is exactly far enough to explain two hours.
 // The umbrella stays unexplained, as all good props should.
 // Submitting the express-train version tonight.
+
+// Optimization pass 2026-12-19, sixteen candidates written.
+// A cat on the keys is a hostage scene every owner recognises.
+// Looking at the clock makes the cat deliberate, not accidental.
+// Chose violence is the comic verdict in two words.
+// Two hours matches the contest title exactly, no padding needed.
+// Moving for a treat she then refused is the final insult.
+// The excuse is specific, visual and impossible to argue with.
+// This was the strongest scene-plus-reversal of the sixteen.
