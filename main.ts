@@ -13,7 +13,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "Sorry — a goose guarded my car door for forty minutes, and I spent the other eighty explaining it to people who think I'm lying.";
+  "Sorry — my toddler put my car keys in the washing machine, pressed start, and I waited for the full cycle like a hostage with laundry.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -36,3 +36,6 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Forty plus eighty makes the two hours add up.
 // Explaining to skeptics is the second punishment.
 // Second look 05:21: strongest scene-plus-reversal kept, wording final.
+// Optimization pass 2026-12-19 13:10 PST, eight candidates written.
+// Keys in the washing machine explain two hours mechanically.
+// Hostage with laundry is the scene in four words.
